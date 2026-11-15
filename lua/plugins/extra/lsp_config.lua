@@ -51,8 +51,13 @@ return {
             init_options = {
                 settings = {
                     lineLength = 100,
-                }
-            }
+                    configuration = {
+                        format = {
+                            ['quote-style'] = 'single'
+                        }
+                    },
+                },
+            },
         })
 
         -- Golang
@@ -80,7 +85,7 @@ return {
                         },
                     },
                 },
-            }
+            },
         })
         vim.api.nvim_create_autocmd('LspAttach', {
             desc = 'Hack to make the diagnostics appear at launch',
