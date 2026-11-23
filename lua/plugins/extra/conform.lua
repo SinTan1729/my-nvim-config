@@ -11,6 +11,7 @@ return {
                 json = { 'prettier' },
                 markdown = { 'prettier' },
                 yaml = { 'prettier' },
+                bib = { 'bibtex-tidy' },
             },
 
             format_on_save = function(bufnr)
@@ -49,6 +50,18 @@ return {
         }
         cnf.formatters.prettier = {
             prepend_args = { '--single-quote' },
+        }
+
+        cnf.formatters.bibtex_tidy = {
+            command = 'bibtex-tidy',
+            args = {
+                '--curly',
+                '--numeric',
+                '--blank-lines',
+                '--align',
+                '--sort-fields',
+            },
+            stdin = true,
         }
     end,
 }
