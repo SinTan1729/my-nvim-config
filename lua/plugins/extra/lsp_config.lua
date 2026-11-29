@@ -137,7 +137,7 @@ return {
         })
 
         -- Misc
-        lsp.enable({ 'bashls', 'fish_lsp', 'hls', 'ts_ls', 'tombi' })
+        lsp.enable({ 'bashls', 'fish_lsp', 'hls', 'ts_ls', 'tombi', 'just' })
 
         vim.api.nvim_create_autocmd('FileType', {
             desc = 'Warn about failed LSP configs',
