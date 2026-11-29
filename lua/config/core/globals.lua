@@ -18,6 +18,7 @@ set.softtabstop = -1
 
 -- Set a color column
 set.textwidth = 100
+set.formatoptions:remove('t')
 set.colorcolumn = '+1'
 -- Fancy status bar
 set.signcolumn = 'yes:1'
