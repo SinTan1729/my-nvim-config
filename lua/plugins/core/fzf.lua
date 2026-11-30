@@ -5,7 +5,11 @@ return {
         return {
             actions = {
                 files = {
-                    ['default'] = fzf.actions.file_edit,
+                    ['enter'] = fzf.actions.file_edit,
+                    ['ctrl-o'] = function()
+                        local filename = fzf.config.__resume_data.last_query
+                        vim.cmd.edit(filename)
+                    end,
                 },
             },
         }
