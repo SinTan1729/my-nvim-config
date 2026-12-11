@@ -169,8 +169,8 @@
       "src": "https://github.com/SirVer/ultisnips"
     },
     "vim-dirtytalk": {
-      "rev": "6d5abdd8430a68d887ee89d3910ecb6082c6118e",
-      "src": "https://github.com/belean/vim-dirtytalk"
+      "rev": "250ad3d396eff64a8f573361b1393a08c6ae8479",
+      "src": "https://github.com/benelan/vim-dirtytalk"
     },
     "vimtex": {
       "rev": "6a46014652b57e62b7b40417ccd1f3214496d0c8",
