@@ -3,8 +3,9 @@ return {
     event = 'LspAttach',
     opts = function()
         local get_client_names = function()
+            local buf = vim.api.nvim_get_current_buf()
             return table.concat(vim.tbl_map(function(c) return c.name end,
-                vim.lsp.get_active_clients()), ', ')
+                vim.lsp.get_clients({ bufnr = buf })), ', ')
         end
 
         local opts = {
