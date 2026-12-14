@@ -106,6 +106,22 @@ return {
             end,
         })
 
+        -- Harper grammar checker
+        lsp_config('harper', {
+            cmd = { 'harper-ls', '--stdio' },
+            filetypes = { 'markdown', 'text', 'asciidoc', 'tex', 'typst' },
+            settings = {
+                ['harper-ls'] = {
+                    diagnosticSeverity = 'hint',
+                    dialect = 'American',
+                    isolateEnglish = true,
+                    linters = {
+                        SpellCheck = false, -- Delegate spelling to Neovim
+                    },
+                },
+            },
+        })
+
         -- Typst
         lsp_config('tinymist', {
             settings = {
