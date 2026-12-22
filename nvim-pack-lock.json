@@ -82,7 +82,7 @@
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
     "moonfly": {
-      "rev": "2c883835f5b7b380a0a9e80695c420f7efebdfe4",
+      "rev": "2b11ac6a8c9c1befac06c0069d0c465991b06340",
       "src": "https://github.com/bluz71/vim-moonfly-colors"
     },
     "neoscroll.nvim": {
@@ -90,7 +90,7 @@
       "src": "https://github.com/karb94/neoscroll.nvim"
     },
     "nvim-autopairs": {
-      "rev": "3172f40c16563db871a58f20d205c710ad782311",
+      "rev": "f44225babc62e66ab77e4a9ab3af5223cbe518e4",
       "src": "https://github.com/windwp/nvim-autopairs"
     },
     "nvim-cmp": {
@@ -98,7 +98,7 @@
       "src": "https://github.com/hrsh7th/nvim-cmp"
     },
     "nvim-lspconfig": {
-      "rev": "e9e80b9682822afeadcc25d4aa44b574bddcf975",
+      "rev": "69e09c3172550c5c345ebdde6e57e9967733c0d9",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-numbertoggle": {
@@ -110,16 +110,16 @@
       "src": "https://github.com/kylechui/nvim-surround"
     },
     "nvim-treesitter": {
-      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
+      "rev": "3fd62232102afa011518bf01a2751a2019e13307",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
     },
     "nvim-treesitter-context": {
-      "rev": "67f432e59ebddc2a65535b81750cb68e73d11e01",
+      "rev": "31ec3ecf0e9b3b62d6e725e4aeba5c4d19699800",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter-context"
     },
     "nvim-treesitter-textobjects": {
-      "rev": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187",
+      "rev": "34c0fd669f59b4e4f3d5d0e35989007cce9d7a4c",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects"
     },
     "nvim-ts-autotag": {
@@ -127,7 +127,7 @@
       "src": "https://github.com/windwp/nvim-ts-autotag"
     },
     "nvim-web-devicons": {
-      "rev": "f7a6f1276208888ccea56ffb0f28cf4262b6b3ba",
+      "rev": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "plenary.nvim": {
@@ -169,11 +169,11 @@
       "src": "https://github.com/SirVer/ultisnips"
     },
     "vim-dirtytalk": {
-      "rev": "f8db38f3f0980641d7779336cd4c7605d0ae156a",
+      "rev": "a4d04ef5ea6747550fb8b583cc65e127b65da85a",
       "src": "https://github.com/benelan/vim-dirtytalk"
     },
     "vimtex": {
-      "rev": "6a46014652b57e62b7b40417ccd1f3214496d0c8",
+      "rev": "daf575db25140aea53506dd4df4bb184d267f509",
       "src": "https://github.com/lervag/vimtex"
     },
     "zpack.nvim": {
