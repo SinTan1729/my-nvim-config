@@ -131,7 +131,7 @@
       "src": "https://github.com/windwp/nvim-ts-autotag"
     },
     "nvim-web-devicons": {
-      "rev": "a10dd2552dda6c84c12cfe0d6bf3d8071ee00993",
+      "rev": "1058ecdb7f3b6395dd464b02581ee0e4b1ff44d9",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "plenary.nvim": {
@@ -139,8 +139,9 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "rainbow-delimiters.nvim": {
-      "rev": "65734f76783705255d9ede8a6e4692e1572801a5",
-      "src": "https://github.com/hiphish/rainbow-delimiters.nvim"
+      "rev": "1a2cdbde538a5b18c3179930ead83b2218b2ed40",
+      "src": "https://github.com/cxwx/rainbow-delimiters.nvim",
+      "version": "'1a2cdbde538a5b18c3179930ead83b2218b2ed40'"
     },
     "remove-comments": {
       "rev": "53b95f59e43fad4d1bc382e61ff46cbda6dcbe73",
