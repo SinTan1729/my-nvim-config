@@ -4,9 +4,9 @@ return {
         { 'smjonas/inc-rename.nvim',     opts = {} },
         { 'aznhe21/actions-preview.nvim' },
         {
-            'felpafel/inlay-hint.nvim',
+            'chrisgrieser/nvim-lsp-endhints',
             event = 'LspAttach',
-            config = true,
+            opts = {},
         },
     },
     config = function()
@@ -24,7 +24,6 @@ return {
             desc = 'Configure LSP based movements',
             group = group,
             callback = function(args)
-                lsp.inlay_hint.enable(true)
                 local buf = args.buf
                 map('n', '<localleader>k', lsp.buf.hover,
                     { buf = buf, desc = 'Hover using LSP' })
@@ -64,6 +63,15 @@ return {
         lsp_config('gopls', {
             settings = {
                 gopls = {
+                    hints = {
+                        rangeVariableTypes = true,
+                        parameterNames = true,
+                        constantValues = true,
+                        assignVariableTypes = true,
+                        compositeLiteralFields = true,
+                        compositeLiteralTypes = true,
+                        functionTypeParameters = true,
+                    },
                     analyses = {
                         inline = false,
                     },
@@ -79,6 +87,7 @@ return {
                 Lua = {
                     diagnostics = { globals = { 'vim' } },
                     telemetry = { enable = false },
+                    hint = { enable = true },
                     format = {
                         defaultConfig = {
                             quote_style = 'single',
