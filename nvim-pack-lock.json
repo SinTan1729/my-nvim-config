@@ -97,6 +97,10 @@
       "rev": "fe29aba4117227a6df637bc41e4b4fb4e98864a0",
       "src": "https://github.com/hrsh7th/nvim-cmp"
     },
+    "nvim-lsp-endhints": {
+      "rev": "3224a1c1b2fe1b067049764a154d4d727425fa6d",
+      "src": "https://github.com/chrisgrieser/nvim-lsp-endhints"
+    },
     "nvim-lspconfig": {
       "rev": "57a0b8f0d20062ba0f8bf821f02eec96c99461d9",
       "src": "https://github.com/neovim/nvim-lspconfig"
@@ -144,9 +148,9 @@
       "version": "'53b95f59e43fad4d1bc382e61ff46cbda6dcbe73'"
     },
     "rustaceanvim": {
-      "rev": "f69c85a955b9a83d495e3dc8d43adb6364a0b765",
+      "rev": "df10b902a13c4dc4283370c8b1f894dee52c4c7f",
       "src": "https://github.com/mrcjkb/rustaceanvim",
-      "version": "8.0.0 - 9.0.0"
+      "version": "9.0.0 - 10.0.0"
     },
     "snacks.nvim": {
       "rev": "f0b53692ffae53647b2cfd2627e8d9254994fa04",

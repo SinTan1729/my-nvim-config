@@ -1,6 +1,6 @@
 return {
     'mrcjkb/rustaceanvim',
-    version = vim.version.range('^8'),
+    version = vim.version.range('^9'),
     lazy = false,
     init = function()
         vim.g.rustaceanvim = {
