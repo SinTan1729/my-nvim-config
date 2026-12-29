@@ -1,6 +1,12 @@
 return {
     'nvim-treesitter/nvim-treesitter',
-    dependencies = { 'hiphish/rainbow-delimiters.nvim' },
+    dependencies = {
+        {
+            'cxwx/rainbow-delimiters.nvim',
+            branch = 'fix-vim-query-v2-grammar',
+            commit = '1a2cdbde538a5b18c3179930ead83b2218b2ed40',
+        }
+    },
     opts = function(_, opts)
         local extra_filetypes = {
             'rust', 'ocaml', 'html', 'javascript', 'css',
